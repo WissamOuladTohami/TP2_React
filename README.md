@@ -1,70 +1,76 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# TP 2 — Gestion de l'état local et interactions utilisateurs avec React
 
-## Available Scripts
+> Travaux pratiques sur la gestion de l'état local et les interactions utilisateurs en React.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎯 Objectifs
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Gérer l'état local avec `useState`
+- Gérer les événements utilisateurs : `onClick`, `onChange`, `onSubmit`
+- Construire des formulaires contrôlés
+- Utiliser `useEffect` pour gérer les effets secondaires
+- Respecter le flux unidirectionnel des données
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Technologies utilisées
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **React** — Bibliothèque JavaScript pour la construction d'interfaces utilisateur
+- **useState** — Hook React pour la gestion de l'état local
+- **useEffect** — Hook React pour la gestion des effets secondaires
+- **Create React App** — Outil d'initialisation de projets React
+- **Node.js / npm** — Environnement d'exécution et gestionnaire de paquets
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📁 Architecture du projet
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
+tp-state/
+├── public/
+└── src/
+    ├── App.js               # Composant racine — assemble tous les composants
+    ├── Compteur.js          # Compteur simple avec useState
+    ├── MessageBouton.js     # Affichage dynamique avec onClick
+    ├── FormulaireNom.js     # Formulaire contrôlé avec onChange et onSubmit
+    ├── CompteurEffet.js     # Compteur avec effet secondaire via useEffect
+    └── index.js             # Point d'entrée de l'application
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## ✏️ Exercices
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+| # | Titre | Concepts abordés |
+|---|-------|-----------------|
+| 1 | Affichage dynamique | `useState`, `onClick`, cycle de messages |
+| 2 | Formulaire d'inscription | Formulaire contrôlé, `onChange`, `onSubmit` |
+| 3 | Compteur avec effet personnalisé | `useState`, `useEffect`, `document.title` |
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🎬 Démonstration vidéo
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Une démonstration vidéo est disponible pour accompagner ce TP. Elle illustre :
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- La mise en place du projet avec Create React App
+- Le fonctionnement de chaque composant en temps réel
+- Les interactions utilisateur (clics, saisie, soumission de formulaire)
+- L'observation des effets dans la console du navigateur
 
-### Code Splitting
+> 📎 
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+https://github.com/user-attachments/assets/1d975a77-6741-49dc-860b-24dbf207cbbc
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
